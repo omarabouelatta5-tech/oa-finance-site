@@ -3562,3 +3562,139 @@ section {
 @media (max-width: 640px) {
   .cert-gallery { grid-template-columns: 1fr 1fr; }
 }
+
+/* AR aging tool */
+.aging {
+  max-width: 1040px;
+  margin: 0 auto;
+  display: grid;
+  gap: 22px;
+}
+.aging-in,
+.aging-out {
+  padding: 24px;
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+  background: #fff;
+}
+.aging-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+.aging-date {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-left: auto;
+  color: var(--muted);
+  font-size: 14px;
+}
+.aging-date input {
+  padding: 8px 10px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--paper);
+}
+.aging-text {
+  display: block;
+  width: 100%;
+  min-height: 210px;
+  padding: 14px 16px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--paper);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 13.5px;
+  line-height: 1.6;
+  resize: vertical;
+}
+.aging-text:focus-visible,
+.aging-date input:focus-visible {
+  outline: 2px solid var(--teal);
+  outline-offset: 2px;
+}
+.aging-note {
+  margin-top: 10px;
+  color: var(--muted);
+  font-size: 14px;
+}
+.aging-err {
+  margin-top: 8px;
+  color: #a2432d;
+  font-weight: 600;
+}
+.aging-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 12px;
+  margin-bottom: 18px;
+}
+.aging-stats div {
+  padding: 14px 16px;
+  border-radius: 14px;
+  background: var(--sand);
+}
+.aging-stats small {
+  display: block;
+  color: var(--muted);
+  font-size: 13px;
+}
+.aging-stats b {
+  font-family: var(--serif);
+  font-size: 1.7rem;
+  font-weight: 400;
+  font-variant-numeric: tabular-nums;
+}
+.aging-scroll {
+  overflow-x: auto;
+  margin-bottom: 16px;
+}
+.aging-table {
+  width: 100%;
+  min-width: 640px;
+  border-collapse: collapse;
+  font-size: 14.5px;
+  font-variant-numeric: tabular-nums;
+}
+.aging-table th,
+.aging-table td {
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--line);
+  text-align: right;
+  white-space: nowrap;
+}
+.aging-table th:first-child {
+  text-align: left;
+}
+.aging-table thead th {
+  color: var(--muted);
+  font-size: 12.5px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.aging-table tbody th {
+  font-weight: 600;
+}
+.aging-table td.late {
+  color: #a2432d;
+  font-weight: 600;
+}
+.aging-table tfoot th,
+.aging-table tfoot td {
+  border-top: 2px solid var(--text);
+  border-bottom: 0;
+  font-weight: 700;
+}
+@media (max-width: 640px) {
+  .aging-in,
+  .aging-out {
+    padding: 16px;
+  }
+  .aging-date {
+    margin-left: 0;
+  }
+}

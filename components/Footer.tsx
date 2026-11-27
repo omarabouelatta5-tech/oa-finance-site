@@ -24,6 +24,7 @@ export default function Footer() {
             <li><Link to="services">Services</Link></li>
             <li><Link to="about">About</Link></li>
             <li><Link to="contact">Contact</Link></li>
+            <li><a href="/tools/ar-aging">Free AR aging tool</a></li>
           </ul>
         </div>
         <div>
